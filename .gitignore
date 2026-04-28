@@ -1,0 +1,41 @@
+# ── Credentials (ROOT LEVEL PROTECTION) ────────────────────────────
+*.json.key
+service-account.json
+service_account.json
+credentials.json
+application_default_credentials.json
+.env
+.env.*
+.env.local
+
+# ── Python ──────────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Node ────────────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+
+# ── Logs ────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ─────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+
+audit_backend_results.json
+audit_backend.py
+summarize_results.py

@@ -1,0 +1,136 @@
+{
+  "disruptions": [
+    {
+      "id": "DISRUPT-001",
+      "type": "WEATHER",
+      "severity": 7.8,
+      "title": "Typhoon Gaemi - Western Pacific",
+      "affected_regions": [
+        "Western Pacific",
+        "Taiwan Strait",
+        "East China Sea",
+        "Philippine Sea"
+      ],
+      "affected_node_ids": [
+        "port_shanghai",
+        "port_busan",
+        "port_tokyo"
+      ],
+      "estimated_duration_days": 3.0,
+      "confidence": 0.89,
+      "summary": "Category 3 Typhoon Gaemi is projected to make landfall near Taiwan within 36 hours, generating sustained winds of 185 km/h and wave heights exceeding 8 metres across the Taiwan Strait and East China Sea. The National Meteorological Administration of China has issued a red storm alert for the Yangtze River Delta coastal zone. Port of Shanghai (Yangshan Deep-Water Terminal) has suspended all vessel movements for inbound and outbound container traffic; crane operations at Waigaoqiao and Wusong terminals are halted pending wind-speed clearance. Port of Busan has restricted approach channels to vessels above 5,000 DWT. Port of Tokyo has activated its storm-preparedness protocol with reduced pilot availability. An estimated 47 container vessels are currently at anchor in the affected zone awaiting weather windows. The disruption is expected to cause cascading delays of 48-96 hours across trans-Pacific and intra-Asia trade lanes once port operations resume due to vessel bunching and berth scheduling backlogs.",
+      "source": "Weather Intelligence Feed",
+      "timestamp": "2024-02-04T06:00:00Z",
+      "is_active": true,
+      "raw_data": {
+        "storm_category": 3,
+        "max_wind_speed_kmh": 185,
+        "central_pressure_hpa": 940,
+        "storm_surge_metres": 4.2,
+        "max_wave_height_metres": 8.1,
+        "projected_landfall": "2024-02-05T18:00:00Z",
+        "landfall_location": "Hualien, Taiwan",
+        "affected_vessels_at_anchor": 47,
+        "source_agency": "Joint Typhoon Warning Center (JTWC)",
+        "advisory_number": "WTPQ30 PGTW 040600"
+      },
+      "impacted_route_ids": [
+        "route_SHA_SIN",
+        "route_SHA_BUS",
+        "route_BUS_TOK",
+        "route_SHA_LAX"
+      ],
+      "estimated_revenue_at_risk_usd": 8400000.0
+    },
+    {
+      "id": "DISRUPT-002",
+      "type": "INFRASTRUCTURE",
+      "severity": 5.2,
+      "title": "Rotterdam Port Congestion - Maasvlakte II Terminal Backlog",
+      "affected_regions": [
+        "North Sea",
+        "Rhine-Scheldt Delta",
+        "Northern Europe"
+      ],
+      "affected_node_ids": [
+        "port_rotterdam",
+        "port_hamburg",
+        "dc_frankfurt",
+        "dc_london"
+      ],
+      "estimated_duration_days": 5.0,
+      "confidence": 0.94,
+      "summary": "Severe vessel bunching at Rotterdam's Maasvlakte II terminal complex has created a significant berth-waiting queue following last week's IT system outage at ECT Delta Terminal. The terminal's automated stacking cranes (ASCs) experienced a software fault on 29 January that halted operations for 14 hours, creating a container backlog of approximately 22,000 TEU. As of 4 February, vessel waiting times average 4.2 days against a normal benchmark of 0.8 days, with 31 vessels currently at anchor in Europoort roads. The Rhine corridor barge services are operating at reduced frequency due to low water levels (-0.7m below gauge at Kaub), adding 18-24 hours to inland waterway connections to Frankfurt, Cologne, and Duisburg. DHL Supply Chain and DB Schenker have activated contingency routing via Hamburg and Antwerp for time-sensitive European consignments. Full terminal recovery is projected within 5 days, though the cascading vessel-schedule disruption across the North Europe range may persist for up to 10 days. Shippers with Rotterdam-dependent cargo should expect gate-out delays of 36-72 hours beyond original estimates.",
+      "source": "Port Intelligence Network",
+      "timestamp": "2024-02-04T08:30:00Z",
+      "is_active": true,
+      "raw_data": {
+        "terminal": "ECT Delta Terminal, Maasvlakte II",
+        "outage_start": "2024-01-29T14:00:00Z",
+        "outage_duration_hours": 14,
+        "backlog_teu": 22000,
+        "vessels_at_anchor": 31,
+        "average_wait_days": 4.2,
+        "normal_wait_days": 0.8,
+        "rhine_water_level_deviation_m": -0.7,
+        "gauge_station": "Kaub",
+        "contingency_ports": ["port_hamburg", "Antwerp"],
+        "source_agency": "Port of Rotterdam Authority",
+        "advisory_reference": "PRA-2024-0204-CON"
+      },
+      "impacted_route_ids": [
+        "route_DXB_ROT",
+        "route_ROT_HAM",
+        "route_ROT_NYK",
+        "route_ROT_FRA",
+        "route_FRA_LON"
+      ],
+      "estimated_revenue_at_risk_usd": 4100000.0
+    },
+    {
+      "id": "DISRUPT-003",
+      "type": "LABOR",
+      "severity": 6.1,
+      "title": "ILWU Labor Dispute - Port of Los Angeles & Long Beach",
+      "affected_regions": [
+        "Southern California",
+        "US West Coast",
+        "Trans-Pacific Corridor"
+      ],
+      "affected_node_ids": [
+        "port_los_angeles",
+        "wh_los_angeles",
+        "dc_chicago"
+      ],
+      "estimated_duration_days": 7.0,
+      "confidence": 0.76,
+      "summary": "The International Longshore and Warehouse Union (ILWU) Local 13 has issued a 72-hour work-to-rule notice at the Ports of Los Angeles and Long Beach effective 5 February 2024, following the breakdown of wage negotiations with the Pacific Maritime Association (PMA) over automation-related redundancy provisions. Work-to-rule action is expected to reduce cargo throughput by approximately 40-55% compared to standard operations, as longshoremen strictly adhere to contractual break schedules and refuse voluntary overtime. Vessel dwell times are projected to increase from an average of 1.2 days to 4-6 days. The twin-port complex handles approximately 40% of all US containerised imports, making this the highest-impact US port labour action in three years. 18 vessels are currently en route to San Pedro Bay with estimated arrivals within the next 7 days. Importers dependent on the SCAL gateway are advised to explore contingency routing via the Ports of Seattle, Tacoma, or Oakland, or to consider cross-Pacific air freight for high-priority, time-sensitive goods. The dispute may escalate to a full work stoppage if federal mediators fail to broker agreement before the 72-hour notice period expires. Revenue-at-risk calculations assume a moderate-disruption scenario with no presidential intervention under Taft-Hartley.",
+      "source": "Labor Relations Intelligence Feed",
+      "timestamp": "2024-02-04T10:15:00Z",
+      "is_active": true,
+      "raw_data": {
+        "union": "ILWU Local 13",
+        "employer_association": "Pacific Maritime Association (PMA)",
+        "action_type": "work-to-rule",
+        "action_start": "2024-02-05T06:00:00Z",
+        "notice_duration_hours": 72,
+        "throughput_reduction_pct": 47.5,
+        "normal_avg_dwell_days": 1.2,
+        "projected_avg_dwell_days": 5.0,
+        "vessels_inbound_7day": 18,
+        "teu_daily_capacity_normal": 25000,
+        "teu_daily_capacity_disrupted": 13250,
+        "contingency_ports": ["Seattle", "Tacoma", "Oakland"],
+        "taft_hartley_risk": "low",
+        "source_agency": "US Department of Labor - FMCS",
+        "advisory_reference": "FMCS-2024-LAX-0204"
+      },
+      "impacted_route_ids": [
+        "route_SHA_LAX",
+        "route_LAX_LAWH",
+        "route_LAX_CHI"
+      ],
+      "estimated_revenue_at_risk_usd": 5700000.0
+    }
+  ]
+}

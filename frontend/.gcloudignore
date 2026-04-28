@@ -1,0 +1,9 @@
+.gcloudignore
+.git
+.gitignore
+node_modules/
+.next/
+.env.local
+.env
+# Dockerfile must be included in the context
+README.md

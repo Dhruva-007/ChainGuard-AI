@@ -1,0 +1,111 @@
+# ── Credentials & Secrets ──────────────────────────────────────────
+.env
+.env.*
+*.json.key
+service-account.json
+service_account.json
+credentials.json
+*-credentials.json
+application_default_credentials.json
+gcloud-credentials.json
+
+# ── Python Virtual Environment ──────────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Python Cache ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# ── Distribution / Packaging ────────────────────────────────────────
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Testing ─────────────────────────────────────────────────────────
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# ── Logs ────────────────────────────────────────────────────────────
+*.log
+logs/
+*.log.*
+
+# ── Local test scripts ──────────────────────────────────────────────
+test*.py
+apitest.py
+testvertex.py
+testraw.py
+teststream.py
+testred.py
+testdisru.py
+testaichat.py
+testaichat2.py
+testres.py
+testest.py
+vertexmodel.py
+vertexregion.py
+testdirect.py
+reset_and_reload.py
+
+# ── IDE ─────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── OS ──────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Jupyter ─────────────────────────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── mypy ────────────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
